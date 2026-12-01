@@ -1,0 +1,6 @@
+{
+  "usuarios": [
+    { "usuario": "joao",  "senhaHash": "<sha256 da senha>", "jogos": ["aitd", "Constructor"] },
+    { "usuario": "xandao", "senha": "604302", "jogos": ["*"] }
+  ]
+}
