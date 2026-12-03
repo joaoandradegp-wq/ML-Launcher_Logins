@@ -3,12 +3,20 @@
     {
       "usuario": "xandao",
       "senhaHash": "e70516985b5a3b564717190269b8c56998c051e9e88a27a1e1c6d4fd84bc4dd1",
-      "jogos": ["*"]
+      "jogos": ["*"],
+      "site": "Mercado Livre",
+      "nome": "Alexandre Teste",
+      "obs": "Pedido 123456",
+      "loginSite": "xandao_ml"
     },
     {
       "usuario": "teste",
       "senhaHash": "e70516985b5a3b564717190269b8c56998c051e9e88a27a1e1c6d4fd84bc4dd1",
-      "jogos": ["arcade","prince2"]    
+      "jogos": ["arcade","prince2"],
+      "site": "Hotmart",
+      "nome": "Usuário de Teste",
+      "obs": "",
+      "loginSite": ""
     }
   ]
 }
