@@ -1,7 +1,19 @@
 {
   "jogos": [
     {
-      "id": "aitd",
+      "id": "aitd1",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "aitd2",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "aitd3",
       "versao": "1.0",
       "url": "",
       "backup": ""
