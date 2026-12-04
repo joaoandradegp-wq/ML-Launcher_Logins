@@ -1,9 +1,7 @@
 {
   "jogos": [
     {
-      "id": "pan",
-      "url": "https://github.com/joaoandradegp-wq/ML-Launcher_Logins/releases/download/pan/PAN.zip",
-      "pasta": ""
+      "id": "pan", "url": "https://github.com/joaoandradegp-wq/ML-Launcher_Logins/releases/download/pan/PAN.zip"
     }
   ]
 }
