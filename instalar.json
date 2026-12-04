@@ -1,8 +1,178 @@
 {
   "jogos": [
     {
+      "id": "aitd",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "atmos",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "blood",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "crunch",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "dott",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "indy",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "monkey",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "gate",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "hell",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "ody",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "sierra",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "time",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "sban",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "carmen",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "elifoot",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "home",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "necro",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "srod",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "prince",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "prince2",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "war2",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "constructor",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "california",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "indy500",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "tunnels",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "bball",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
       "id": "pan",
-      "url": "https://github.com/joaoandradegp-wq/ML-Launcher_Logins/releases/download/pan/PAN.zip"
+      "versao": "1.0",
+      "url": "https://github.com/joaoandradegp-wq/ML-Launcher_Logins/releases/download/pan/PAN.zip",
+      "backup": ""
+    },
+    {
+      "id": "ace",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "arcade",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
     }
   ]
 }
