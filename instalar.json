@@ -43,12 +43,6 @@
       "backup": ""
     },
     {
-      "id": "indy",
-      "versao": "1.0",
-      "url": "",
-      "backup": ""
-    },
-    {
       "id": "monkey",
       "versao": "1.0",
       "url": "",
@@ -87,25 +81,25 @@
     {
       "id": "sban",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/f3dM34m8?inline=true",
       "backup": ""
     },
     {
       "id": "carmen",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/xLz9HsG5?inline=true",
       "backup": ""
     },
     {
       "id": "elifoot",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/KIvk2gnw?inline=true",
       "backup": ""
     },
     {
       "id": "home",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/qTsyWOaB?inline=true",
       "backup": ""
     },
     {
@@ -117,19 +111,19 @@
     {
       "id": "srod",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/6aTJYcKQ?inline=true",
       "backup": ""
     },
     {
       "id": "prince",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/-XilRGhC?inline=true",
       "backup": ""
     },
     {
       "id": "prince2",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/vL0qM4vL?inline=true",
       "backup": ""
     },
     {
@@ -147,31 +141,31 @@
     {
       "id": "california",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/vKcfN5Y5?inline=true",
       "backup": ""
     },
     {
-      "id": "indy500",
+      "id": "indy",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/LvBLkeWI?inline=true",
       "backup": ""
     },
     {
       "id": "tunnels",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/frKVZI4q?inline=true",
       "backup": ""
     },
     {
       "id": "bball",
       "versao": "1.0",
-      "url": "",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/9TlXEBqk?inline=true",
       "backup": ""
     },
     {
       "id": "pan",
       "versao": "1.0",
-      "url": "https://github.com/joaoandradegp-wq/ML-Launcher_Logins/releases/download/pan/PAN.zip",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/5PhbeYC7?inline=true",
       "backup": ""
     },
     {
