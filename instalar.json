@@ -179,6 +179,36 @@
       "versao": "1.0",
       "url": "",
       "backup": ""
+    },
+    {
+      "id": "dig",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "ft",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "knight",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "loom",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
+    },
+    {
+      "id": "samnmax",
+      "versao": "1.0",
+      "url": "",
+      "backup": ""
     }
   ]
 }
