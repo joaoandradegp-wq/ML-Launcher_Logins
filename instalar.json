@@ -239,6 +239,12 @@
       "versao": "1.0",
       "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/O0KTvw6I?inline=true",
       "backup": ""
-    }        
+    },       
+    {
+      "id": "sanit",
+      "versao": "1.0",
+      "url": "http://server.yakalo-trout.ts.net:8080/api/public/dl/VDJXM1Zy?inline=true",
+      "backup": ""
+    }            
   ]
 }
